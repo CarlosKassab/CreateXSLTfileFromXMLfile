@@ -42,11 +42,11 @@ Executing the program:
 
 Help:
 
-	Send email to: laran.ikal@gmail.com
+	Send email to: ckassab@pm.me
 
 Authors:
 
-	Carlos Kassab => laran.ikal@gmail.com
+	Carlos Kassab => ckassab@pm.me
 
 Version History:
 
